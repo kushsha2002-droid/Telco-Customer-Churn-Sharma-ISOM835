@@ -18,7 +18,7 @@ This is a separate synthetic randomized experiment, not an experiment conducted 
 - Analyze all assigned customers; no missing outcomes are simulated. No interim testing.
 - Allocation chi-square check is a pipeline integrity diagnostic only. Exact balanced randomization ensures a p-value of 1 and does not establish that a real experiment is free of allocation bias.
 
-## Run
+## Reproducibility
 
 From repository root with the statistical dependencies installed:
 
@@ -31,7 +31,7 @@ Requires Python, pandas, NumPy, SciPy, statsmodels and pytest. No network or war
 
 The simulation illustrates statistical methods under assumed treatment effects. It does not demonstrate actual retention effectiveness or realized financial benefits. Results must not be interpreted as causal evidence for a real company. No offer costs or real customer behavior are observed.
 
-## Recorded local execution
+## Experimental results
 
 On December 11, 2026, the fixed-seed simulation returned:
 
@@ -57,7 +57,7 @@ Run from the repository root with Streamlit, Plotly and the statistical librarie
 .\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
 ```
 
-The dashboard holds the experiment fixed while allowing campaign cost and future contribution assumptions to vary. It displays the effect interval, financial break-even threshold, contribution bridge, conditional financial interval and sensitivity heatmap. Local dashboard rendering, the $10 cost scenario and reset to the $5/$300 defaults were visually verified on December 11, 2026. The $10 scenario produced -$7,450 net contribution, -23.24% ROI and a 3.333 pp break-even threshold, while all statistical KPIs stayed fixed. The deployed dashboard URL was confirmed by the project owner. Final chart formatting was visually verified in the $10 scenario: gross margin remains teal, campaign cost and negative net margin are red, labels are visible, and the interval caption identifies USD. Anonymous access was not independently verified.
+The dashboard holds the experiment fixed while allowing campaign cost and future contribution assumptions to vary. It displays the effect interval, financial break-even threshold, contribution bridge, conditional financial interval and sensitivity heatmap. Local dashboard rendering, the $10 cost scenario and reset to the $5/$300 defaults were visually verified on December 11, 2026. The $10 scenario produced -$7,450 net contribution, -23.24% ROI and a 3.333 pp break-even threshold, while all statistical KPIs stayed fixed. The dashboard is deployed on Streamlit Community Cloud. Final chart formatting was visually verified in the $10 scenario: gross margin remains teal, campaign cost and negative net margin are red, labels are visible, and the interval caption identifies USD. Unauthenticated access has not been independently verified.
 
 ## Automated validation
 
