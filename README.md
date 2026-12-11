@@ -4,6 +4,8 @@
 
 ## Portfolio extension — Retention Experiment Intelligence
 
+**[Launch the interactive dashboard](https://retention-experiment-intelligence.streamlit.app/)** · [Experiment methodology](ab_testing/README.md)
+
 A separate synthetic randomized A/B test demonstrates experiment design, statistical inference and conditional campaign economics. It does not use the original observational dataset as randomized experiment data.
 
 | Experiment result | Value |
@@ -23,7 +25,7 @@ The financial point estimate assumes $5 per assigned treatment customer and $300
 - [Interactive Streamlit source](streamlit_app.py)
 - [Automated validation — first successful CI run](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions/runs/48782769254)
 
-Seven local automated tests passed, including the interactive dashboard regression test. The first GitHub Actions run also passed.
+Seven local automated tests passed, including the interactive dashboard regression test. The first GitHub Actions run and the [post-refinement CI run](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions/runs/48784150479) both passed. Dashboard rendering, the $10 cost scenario, reset and final chart formatting were visually verified in the development and deployed app screenshots.
 
 Run the extension from the repository root using Python 3.12:
 
