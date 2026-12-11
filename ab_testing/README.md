@@ -31,4 +31,18 @@ Requires Python, pandas, NumPy, SciPy, statsmodels and pytest. No network or war
 
 The simulation illustrates statistical methods under assumed treatment effects. It does not demonstrate actual retention effectiveness or realized financial benefits. Results must not be interpreted as causal evidence for a real company. No offer costs or real customer behavior are observed.
 
-Status: implementation committed; local execution verification pending.
+## Recorded local execution
+
+On December 11, 2026, the fixed-seed simulation returned:
+
+| Metric | Control | Treatment |
+| --- | ---: | ---: |
+| Assigned customers | 3,205 | 3,205 |
+| Churned | 328 | 246 |
+| Churn rate | 10.23% | 7.68% |
+
+Absolute reduction: 2.559 percentage points; relative reduction: 25%; 95% confidence interval: 1.162 to 3.960 percentage points; two-sided p-value: 0.000335. Allocation check p-value: 1 by design. The null of equal churn rates was rejected for the synthetic experiment. All three initial automated tests passed in 1.30 seconds.
+
+See [illustrative campaign economics](business_case.md) for the separate financial model, assumptions and reproducible commands. Its additional automated tests are pending local verification.
+
+The synthetic effect is a demonstration of the statistical workflow, not real-world evidence.
