@@ -1,8 +1,8 @@
 # Illustrative retention campaign economics
 
-## Recorded synthetic experiment
+## Experimental inputs
 
-Local execution on December 11, 2026 produced 328 churn events among 3,205 control customers and 246 among 3,205 treatment customers. Absolute churn reduction was 2.559 percentage points (95% Newcombe interval: 1.162 to 3.960 pp), relative reduction 25%, two-sided p-value 0.000335. The original three Python tests passed in 1.30 seconds.
+Local execution on December 11, 2026 produced 328 churn events among 3,205 control customers and 246 among 3,205 treatment customers. Absolute churn reduction was 2.559 percentage points (95% Newcombe interval: 1.162 to 3.960 pp), relative reduction 25%, two-sided p-value 0.000335. 
 
 ## Financial assumptions
 
@@ -25,7 +25,7 @@ Break-even absolute reduction = campaign cost per assigned customer / contributi
 
 The conditional net contribution interval applies the two endpoints of the churn reduction confidence interval to the same cost and contribution assumptions. It captures sampling uncertainty in the simulated effect only, not uncertainty in the financial inputs or future retention.
 
-## Verified illustrative economics
+## Base-case financial estimates
 
 | Metric | Value |
 | --- | ---: |
@@ -47,4 +47,4 @@ Run from the repository root:
 .\.venv\Scripts\python.exe -m pytest ab_testing -q
 ```
 
-Financial module status: locally validated on December 11, 2026. All six experiment and financial tests passed in 1.27 seconds. The conditional 95% net contribution interval was -$4,856.15 to $22,050.63. The interval includes break-even, despite the positive point estimate.
+Financial validation: December 11, 2026. All six experiment and financial tests passed in 1.27 seconds. The conditional 95% net contribution interval was -$4,856.15 to $22,050.63. The interval includes break-even, despite the positive point estimate.
