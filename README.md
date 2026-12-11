@@ -1,5 +1,7 @@
 # Telco Customer Churn Prediction – ISOM 835
 
+[![Portfolio CI](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions/workflows/portfolio-ci.yml/badge.svg)](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions/workflows/portfolio-ci.yml)
+
 ## Portfolio extension — Retention Experiment Intelligence
 
 A separate synthetic randomized A/B test demonstrates experiment design, statistical inference and conditional campaign economics. It does not use the original observational dataset as randomized experiment data.
@@ -19,7 +21,9 @@ The financial point estimate assumes $5 per assigned treatment customer and $300
 - [Experiment methodology and results](ab_testing/README.md)
 - [Campaign economics and assumptions](ab_testing/business_case.md)
 - [Interactive Streamlit source](streamlit_app.py)
-- [Automated validation](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions)
+- [Automated validation — first successful CI run](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions/runs/48782769254)
+
+Seven local automated tests passed, including the interactive dashboard regression test. The first GitHub Actions run also passed.
 
 Run the extension from the repository root using Python 3.12:
 
