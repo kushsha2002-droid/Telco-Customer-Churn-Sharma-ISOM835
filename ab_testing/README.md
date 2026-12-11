@@ -43,6 +43,16 @@ On December 11, 2026, the fixed-seed simulation returned:
 
 Absolute reduction: 2.559 percentage points; relative reduction: 25%; 95% confidence interval: 1.162 to 3.960 percentage points; two-sided p-value: 0.000335. Allocation check p-value: 1 by design. The null of equal churn rates was rejected for the synthetic experiment. All three initial automated tests passed in 1.30 seconds.
 
-See [illustrative campaign economics](business_case.md) for the separate financial model, assumptions and reproducible commands. Its additional automated tests are pending local verification.
+See [illustrative campaign economics](business_case.md) for the separate financial model, assumptions and reproducible commands. All six experiment and financial tests passed in 1.27 seconds on December 11, 2026.
 
 The synthetic effect is a demonstration of the statistical workflow, not real-world evidence.
+
+## Interactive dashboard
+
+Run from the repository root with Streamlit, Plotly and the statistical libraries installed:
+
+```powershell
+.\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
+```
+
+The dashboard holds the experiment fixed while allowing campaign cost and future contribution assumptions to vary. It displays the effect interval, financial break-even threshold, contribution bridge, conditional financial interval and sensitivity heatmap. Local dashboard execution and public deployment have not yet been verified.
