@@ -159,7 +159,8 @@ with left:
     st.markdown("**Incremental contribution bridge**")
     fig = go.Figure(go.Waterfall(
         x=["Gross margin", "Campaign cost", "Net margin"],
-        measure=["absolute", "relative", "total"],
+        # The first contribution starts from zero and uses the increase color.
+        measure=["relative", "relative", "total"],
         y=[r["gross_incremental_margin"], -r["campaign_cost"], 0],
         increasing=dict(marker=dict(color=TEAL)), decreasing=dict(marker=dict(color=RED)),
         totals=dict(marker=dict(color=GREEN if r["net_incremental_margin"] >= 0 else RED)),
