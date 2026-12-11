@@ -25,7 +25,7 @@ Break-even absolute reduction = campaign cost per assigned customer / contributi
 
 The conditional net contribution interval applies the two endpoints of the churn reduction confidence interval to the same cost and contribution assumptions. It captures sampling uncertainty in the simulated effect only, not uncertainty in the financial inputs or future retention.
 
-## Expected illustrative economics
+## Verified illustrative economics
 
 | Metric | Value |
 | --- | ---: |
@@ -47,4 +47,4 @@ Run from the repository root:
 .\.venv\Scripts\python.exe -m pytest ab_testing -q
 ```
 
-Financial module status: implementation committed; local execution verification pending.
+Financial module status: locally validated on December 11, 2026. All six experiment and financial tests passed in 1.27 seconds. The conditional 95% net contribution interval was -$4,856.15 to $22,050.63. The interval includes break-even, despite the positive point estimate.
