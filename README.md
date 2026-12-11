@@ -1,5 +1,36 @@
 # Telco Customer Churn Prediction – ISOM 835
 
+## Portfolio extension — Retention Experiment Intelligence
+
+A separate synthetic randomized A/B test demonstrates experiment design, statistical inference and conditional campaign economics. It does not use the original observational dataset as randomized experiment data.
+
+| Experiment result | Value |
+| --- | ---: |
+| Simulated customers | 6,410 (3,205 per arm) |
+| Control / treatment churn | 10.23% / 7.68% |
+| Absolute churn reduction | 2.559 percentage points |
+| Relative churn reduction | 25.00% |
+| Two-sided p-value | 0.000335 |
+| 95% Newcombe interval | 1.162–3.960 pp |
+| Illustrative net contribution / ROI | $8,575 / 53.51% |
+
+The financial point estimate assumes $5 per assigned treatment customer and $300 in future contribution per incrementally retained customer, with persistence over 12 months. Its conditional interval includes a loss. No actual customer impact or realized profit is claimed.
+
+- [Experiment methodology and results](ab_testing/README.md)
+- [Campaign economics and assumptions](ab_testing/business_case.md)
+- [Interactive Streamlit source](streamlit_app.py)
+- [Automated validation](https://github.com/kushsha2002-droid/Telco-Customer-Churn-Sharma-ISOM835/actions)
+
+Run the extension from the repository root using Python 3.12:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest ab_testing -q
+python -m streamlit run streamlit_app.py
+```
+
+The original academic predictive analytics project is preserved below.
+
 ## Project Overview
 This project applies predictive analytics and machine learning techniques to predict customer churn in the telecommunications industry. The analysis follows the full workflow from EDA and preprocessing to model evaluation and business recommendations.
 
