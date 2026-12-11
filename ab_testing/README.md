@@ -55,4 +55,8 @@ Run from the repository root with Streamlit, Plotly and the statistical librarie
 .\.venv\Scripts\python.exe -m streamlit run streamlit_app.py
 ```
 
-The dashboard holds the experiment fixed while allowing campaign cost and future contribution assumptions to vary. It displays the effect interval, financial break-even threshold, contribution bridge, conditional financial interval and sensitivity heatmap. Local dashboard execution and public deployment have not yet been verified.
+The dashboard holds the experiment fixed while allowing campaign cost and future contribution assumptions to vary. It displays the effect interval, financial break-even threshold, contribution bridge, conditional financial interval and sensitivity heatmap. Local dashboard rendering, the $10 cost scenario and reset to the $5/$300 defaults were visually verified on December 11, 2026. The $10 scenario produced -$7,450 net contribution, -23.24% ROI and a 3.333 pp break-even threshold, while all statistical KPIs stayed fixed. Public deployment and the final chart refinement still require verification.
+
+## Automated validation
+
+Install the pinned direct dependencies with `python -m pip install -r requirements-dev.txt`, then run `python -m pytest ab_testing -q`. GitHub Actions runs the experiment, economics and dashboard regression tests on Python 3.12. The dashboard regression checks both financial sliders, fixed statistical KPIs, reset and the zero-cost ROI edge case. CI does not deploy the app. First workflow result pending verification.
