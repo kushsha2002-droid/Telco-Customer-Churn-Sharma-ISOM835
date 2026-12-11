@@ -168,7 +168,11 @@ with left:
         text=[usd(r["gross_incremental_margin"]), usd(-r["campaign_cost"]), usd(r["net_incremental_margin"])],
         textposition="outside",
     ))
-    fig.update_yaxes(tickprefix="$")
+    # Reserve room above and below the bridge for outside value labels.
+    bridge_min = min(0, r["gross_incremental_margin"], r["net_incremental_margin"])
+    bridge_max = max(0, r["gross_incremental_margin"], r["net_incremental_margin"])
+    bridge_pad = max(1, (bridge_max - bridge_min) * 0.16)
+    fig.update_yaxes(tickprefix="$", range=[bridge_min - bridge_pad, bridge_max + bridge_pad])
     show(theme(fig))
 with right:
     st.markdown("**Conditional net contribution interval**")
@@ -182,7 +186,7 @@ with right:
     fig.update_xaxes(tickprefix="$", title="Net contribution (USD)")
     fig.update_yaxes(showticklabels=False)
     show(theme(fig))
-    st.caption(f"95% conditional interval: {usd(lo)} to {usd(hi)}. Sampling uncertainty only; financial assumptions are held fixed.")
+    st.caption(f"95% conditional interval (USD): {lo:,.0f} to {hi:,.0f}. Sampling uncertainty only; financial assumptions are held fixed.")
 
 st.subheader("Sensitivity analysis")
 cost_grid = np.linspace(0, 20, 41)
